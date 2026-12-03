@@ -36,9 +36,12 @@ Spec-driven development in Kiro IDE: `requirements.md` (EARS format),
 Steering docs in `.kiro/steering/` (`product.md`, `tech.md`, `structure.md`)
 kept the build on the single-file, zero-dependency constraint.
 
-> Status: scaffold. `index.html` is created by Kiro in task 1 of
-> `.kiro/specs/pumpkin-candy-rain/tasks.md` — this repo currently holds the
-> spec, steering, submission draft, and repo files only.
+## Tests
+
+```bash
+node --test tests/   # scoring, levels, spawn rules
+node tests/smoke.js  # headless 2-minute play-through
+```
 
 ## Repo layout
 
@@ -47,7 +50,8 @@ pumpkin-candy-rain/
 ├── .kiro/
 │   ├── specs/pumpkin-candy-rain/   # requirements.md, design.md, tasks.md
 │   └── steering/                   # product.md, tech.md, structure.md
-├── index.html                      # the game (created by Kiro, task 1)
+├── index.html                      # the game
+├── tests/                          # node --test rules + headless smoke run
 ├── README.md
 ├── LICENSE                         # MIT
 └── docs/submission.md              # Devpost submission text draft
