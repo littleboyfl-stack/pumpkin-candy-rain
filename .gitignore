@@ -1,0 +1,6 @@
+# NEVER ignore .kiro/ — Kiroween rules: adding /.kiro to .gitignore
+# could disqualify the submission.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
